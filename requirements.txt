@@ -1,0 +1,6 @@
+Plaintext
+
+pandas
+numpy
+openpyxl
+ipykernel
